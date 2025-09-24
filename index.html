@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+  <script type="text/javascript" src="https://embeds.iubenda.com/widgets/59bd0602-c540-4571-803a-c542a5da7853.js">
+    (function (w,d) {
+      var loader = function () {
+        var s = d.createElement("script"),
+          tag = d.getElementsByTagName("script")[0];
+        s.src="https://cdn.iubenda.com/iubenda.js";
+        tag.parentNode.insertBefore(s,tag);
+      };
+      if(w.addEventListener){w.addEventListener("load", loader, false);}
+      else if(w.attachEvent){w.attachEvent("onload", loader);}
+      else{w.onload = loader;}
+    })(window, document);
+  </script>
+
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
